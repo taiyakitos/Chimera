@@ -78,6 +78,7 @@ document.querySelectorAll(".message").forEach(box => {
 
         const text = document.createElement("span");
         text.textContent = character.quirk(message);
+text.style.color = character.color;
 
         p.append(speaker, text);
         box.appendChild(p);

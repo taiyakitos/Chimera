@@ -60,9 +60,6 @@ document.querySelectorAll(".message").forEach(box => {
 
     box.innerHTML = "";
 
-    // Rest of your existing code...
-});
-
     for (const line of lines) {
         const separator = line.indexOf(":");
         if (separator === -1) continue;

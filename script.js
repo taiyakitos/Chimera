@@ -56,9 +56,12 @@ const characters = {
 };
 
 document.querySelectorAll(".message").forEach(box => {
-    const lines = box.innerText.trim().split("\n");
+    const lines = box.textContent.trim().split(/\r?\n/);
 
     box.innerHTML = "";
+
+    // Rest of your existing code...
+});
 
     for (const line of lines) {
         const separator = line.indexOf(":");

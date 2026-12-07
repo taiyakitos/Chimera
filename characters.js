@@ -13,14 +13,15 @@ export const characters = {
     },
     enny: {
         color: "green",
-        quirk: text => text
+        quirk: text => text.replace(/\b\w/g, character => character.toUpperCase())
     },
     sornice: {
         color: "#6598c7",
         quirk: text => {
-            text = text.replace("o ", "ohoho ");
-            text = text.toLowerCase();
-            return text;
+            return text
+            .replace(/o /gi, "ohoho ")
+            .toLowerCase()
+            
         }
     },
     wryan: {
@@ -30,9 +31,10 @@ export const characters = {
     ganache: {
         color: "#95a818",
         quirk: text => {
-            text = text.replace("S", "$");
-            text = text.replace("c", "¢");
-            return text;
+            return text 
+            .replace(/s/gi, "$")
+            .replace(/c/gi, "¢")
+            
         }
     }
 };

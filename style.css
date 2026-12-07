@@ -53,3 +53,7 @@
   color: blue;
   font-size: 30;
 }
+
+.message {
+  -webkit-text-stroke: black 0.7px;
+}

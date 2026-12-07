@@ -54,7 +54,3 @@
   font-size: 30;
 }
 
-.message {
--webkit-text-fill: currentColor;
-  -webkit-text-stroke: black 0.3px;
-}

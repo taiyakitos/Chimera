@@ -55,5 +55,6 @@
 }
 
 .message {
-  -webkit-text-stroke: black 0.7px;
+-webkit-text-fill: currentColor;
+  -webkit-text-stroke: black 0.3px;
 }

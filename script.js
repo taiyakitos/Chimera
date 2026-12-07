@@ -1,22 +1,21 @@
 
-
 const characters = {
-    Pete: {
+    pete: {
         color: "yellow",
         quirk: text => text.toUpperCase()
     },
 
-    Lucy: {
+    lucy: {
         color: "blue",
         quirk: text => text.toLowerCase()
     },
 
-    QUINZEL: {
+    quinzel: {
         color: "purple",
         quirk: text => text
     },
 
-    Enny: {
+    enny: {
         color: "green",
         quirk: text => text
     }
@@ -31,7 +30,7 @@ document.querySelectorAll(".message").forEach(box => {
         const separator = line.indexOf(":");
         if (separator === -1) continue;
 
-        const name = line.slice(0, separator).trim();
+        const name = line.slice(0, separator).trim().toLowerCase();
         const message = line.slice(separator + 1).trim();
 
         const character = characters[name];
@@ -51,6 +50,7 @@ text.style.color = character.color;
         box.appendChild(p);
     }
 });
+
 
 async function checkUrl(url) {
     try {

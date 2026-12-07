@@ -1,12 +1,13 @@
 import { characters } from "./characters.js";
 
-
-fetch("../components/header.html")
-    .then(response => response.text())
-    .then(data => {
-    document.getElementById("header-container").innerHTML = data;
-});
-
+const headerContainer = document.querySelector(".header-container");
+if (headerContainer) {
+    fetch(new URL("./components%20/header.html", import.meta.url))
+        .then(response => response.text())
+        .then(data => {
+            headerContainer.innerHTML = data;
+        });
+}
 
 document.querySelectorAll(".message").forEach(box => {
     const lines = box.textContent.trim().split(/\r?\n/);
@@ -21,7 +22,7 @@ document.querySelectorAll(".message").forEach(box => {
             box.appendChild(p);
             continue};
 
-        const name = line.slice(0, separator).trim();
+        const name = line.slice(0, separator).trim().toLowerCase();
         const message = line.slice(separator + 1).trim();
 
         const character = characters[name];
@@ -41,6 +42,7 @@ text.style.color = character.color;
         box.appendChild(p);
     }
 });
+
 
 async function checkUrl(url) {
     try {

@@ -1,21 +1,21 @@
-const characters = {
-    Pete: {
+export const characters = {
+    pete: {
         color: "#c9a42a",
         quirk: text => text
     },
-    Lucy: {
+    lucy: {
         color: "#ff10bf",
         quirk: text => text.toLowerCase()
     },
-    QUINZEL: {
+    quinzel: {
         color: "purple",
         quirk: text => text
     },
-    Enny: {
+    enny: {
         color: "green",
         quirk: text => text
     },
-    Sornice: { 
+    sornice: {
         color: "#6598c7",
         quirk: text => {
             text = text.replace("o ", "ohoho ");
@@ -23,11 +23,11 @@ const characters = {
             return text;
         }
     },
-    Wryan: {
+    wryan: {
         color: "#ab5f13",
         quirk: text => text.toUpperCase()
         },
-    Ganache: {
+    ganache: {
         color: "#95a818",
         quirk: text => {
             text = text.replace("S", "$");
@@ -35,6 +35,4 @@ const characters = {
             return text;
         }
     }
-
-
-    }
+};

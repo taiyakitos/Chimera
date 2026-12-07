@@ -95,5 +95,5 @@ document.querySelectorAll(".pageButton").forEach(async next => {
         if (next.innerText.trim() == "") { next.innerText = "==>";}
         if (!next.getAttribute("href")?.trim()) {next.href = novaUrl;};
     }
-    else { next.remove() };
+    else { if (!next.getAttribute("href")?.trim()) {next.remove()}};
 })

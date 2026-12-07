@@ -51,4 +51,7 @@ a { font-size: 40px; margin-left: 60px; margin-bottom: 60px;}
             cursor: pointer;
 }
 
-#QUINZEL { color: #FF00FF; }
+.pageButton {
+  color: blue;
+  font-size: 30;
+}

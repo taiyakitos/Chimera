@@ -1,26 +1,12 @@
+import { characters } from "./characters.js";
 
 
-const characters = {
-    Pete: {
-        color: "yellow",
-        quirk: text => text.toUpperCase()
-    },
+fetch("../components/header.html")
+    .then(response => response.text())
+    .then(data => {
+    document.getElementById("header-container").innerHTML = data;
+});
 
-    Lucy: {
-        color: "blue",
-        quirk: text => text.toLowerCase()
-    },
-
-    QUINZEL: {
-        color: "purple",
-        quirk: text => text
-    },
-
-    Enny: {
-        color: "green",
-        quirk: text => text
-    }
-};
 
 document.querySelectorAll(".message").forEach(box => {
     const lines = box.textContent.trim().split(/\r?\n/);
@@ -29,13 +15,17 @@ document.querySelectorAll(".message").forEach(box => {
 
     for (const line of lines) {
         const separator = line.indexOf(":");
-        if (separator === -1) continue;
+        if (separator === -1) { 
+            const p = document.createElement("p");
+            p.textContent = line.trim();
+            box.appendChild(p);
+            continue};
 
         const name = line.slice(0, separator).trim();
         const message = line.slice(separator + 1).trim();
 
         const character = characters[name];
-        if (!character) continue;
+        if (!character) {continue};
 
         const p = document.createElement("p");
 

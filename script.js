@@ -39,13 +39,13 @@ document.querySelectorAll(".message").forEach(box => {
         const p = document.createElement("p");
 
         const speaker = document.createElement("strong");
-        speaker.textContent = name + ": ";
+        speaker.textContent = character.name + ": ";
         applyCharacterStyle(speaker, character);
 
         const text = document.createElement("span");
         text.textContent = character.quirk(message);
 
-apllyCharacterStyle(text, character);
+applyCharacterStyle(text, character);
 
         p.append(speaker, text);
         box.appendChild(p);

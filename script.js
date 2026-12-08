@@ -9,6 +9,14 @@ if (headerContainer) {
         });
 }
 
+
+function applyCharacterStyle(element, character) {
+    Object.assign(element.style, {
+        color: character.color,
+        ...character.style
+    });
+}
+
 document.querySelectorAll(".message").forEach(box => {
     const lines = box.textContent.trim().split(/\r?\n/);
 
@@ -32,11 +40,12 @@ document.querySelectorAll(".message").forEach(box => {
 
         const speaker = document.createElement("strong");
         speaker.textContent = name + ": ";
-        speaker.style.color = character.color;
+        applyCharacterStyle(speaker, character);
 
         const text = document.createElement("span");
         text.textContent = character.quirk(message);
-text.style.color = character.color;
+
+apllyCharacterStyle(text, character);
 
         p.append(speaker, text);
         box.appendChild(p);

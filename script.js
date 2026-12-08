@@ -39,7 +39,7 @@ document.querySelectorAll(".message").forEach(box => {
         const p = document.createElement("p");
 
         const speaker = document.createElement("strong");
-        speaker.textContent = character.name + ": ";
+        speaker.textContent = (character.name || name )+ ": ";
         applyCharacterStyle(speaker, character);
 
         const text = document.createElement("span");

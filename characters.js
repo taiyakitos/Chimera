@@ -74,23 +74,23 @@ name: "Sapão",
 
 taffy: {
     color: "#87CEEB",
-    style: `
+    style: 
         background: linear-gradient(to bottom, #87CEEB, #F4A6C8);
         -webkit-background-clip: text;
         color: transparent;
-    `,
+    ,
     quirk: text => text.replace(/o/gi, "@")
 },
 
 bom: {
 name: "Beast of Mockery", 
     color: "#000000",
-    style: `
+    style: 
         background: radial-gradient(circle, #F2B6C8 0%, #000000 75%);
         -webkit-background-clip: text;
         color: transparent;
         letter-spacing: 2px;
-    `,
+    ,
     quirk: text => text.replace(/\./g, "...")
 }
 };

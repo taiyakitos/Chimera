@@ -65,7 +65,7 @@ harlow: {
 },
 
 frog: {
-name: Sapão, 
+name: "Sapão", 
     color: "#354B35",
     quirk: text => text
         .replace(/o/gi, "OO")
@@ -83,6 +83,7 @@ taffy: {
 },
 
 bom: {
+name: "Beast of Mockery", 
     color: "#000000",
     style: `
         background: radial-gradient(circle, #F2B6C8 0%, #000000 75%);

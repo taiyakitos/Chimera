@@ -1,9 +1,5 @@
 
 export const characters = {
-    pete: {
-        color: "#c9a42a",
-        quirk: text => text
-    },
     lucy: {
         color: "#ff10bf",
         quirk: text => text.toLowerCase()
@@ -40,5 +36,60 @@ export const characters = {
         quirk: text => text
             .replace(/s/gi, "$")
             .replace(/c/gi, "¢")
-    }
+    }, 
+
+caspian: {
+    color: "#B85A00",
+    quirk: text => text.replace(/O/g, "∅")
+},
+
+pete: {
+    color: "#c9a42a",
+    quirk: text => text
+        .replace(/,/g, ",,")
+        .replace(/\./g, ",")
+},
+
+
+toth: {
+    color: "#8B0000",
+    quirk: text => text
+        .toLowerCase()
+        .replace(/[time]/g, char => char.toUpperCase())
+        .replace(/T/g, "⧖")
+},
+
+harlow: {
+    color: "#65616A",
+    quirk: text => text.toLowerCase()
+},
+
+frog: {
+name: Sapão, 
+    color: "#354B35",
+    quirk: text => text
+        .replace(/o/gi, "OO")
+        .replace(/u/gi, "℧")
+},
+
+taffy: {
+    color: "#87CEEB",
+    style: `
+        background: linear-gradient(to bottom, #87CEEB, #F4A6C8);
+        -webkit-background-clip: text;
+        color: transparent;
+    `,
+    quirk: text => text.replace(/o/gi, "@")
+},
+
+bom: {
+    color: "#000000",
+    style: `
+        background: radial-gradient(circle, #F2B6C8 0%, #000000 75%);
+        -webkit-background-clip: text;
+        color: transparent;
+        letter-spacing: 2px;
+    `,
+    quirk: text => text.replace(/\./g, "...")
+}
 };

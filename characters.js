@@ -88,7 +88,7 @@ name: "Beast of Mockery",
     style: {
         background: "radial-gradient(circle, #F2B6C8 0%, #000000 75%)", 
         webkitBackgroundClip: "text", 
-        color: "transparent";, 
+        color: "transparent", 
         letterSpacing: "2px"
     },
     quirk: text => text.replace(/\./g, "...")

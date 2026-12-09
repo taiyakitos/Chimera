@@ -75,7 +75,7 @@ name: "Sapão",
 taffy: {
     color: "#87CEEB",
     style: {
-        background: "linear-gradient(to bottom, #87CEEB, #F4A6C8)", 
+        background: "linear-gradient(to bottom, #87CEFF, #FFA6C8)", 
         webkitBackgroundClip: "text", 
         color: "transparent"
     },
@@ -86,10 +86,10 @@ bom: {
 name: "Beast of Mockery", 
     color: "#000000",
     style: {
-        background: "radial-gradient(circle, #F2B6C8 0%, #000000 75%)", 
+        background: "radial-gradient(circle, #FBB6C8 0%, #000000 75%)", 
         webkitBackgroundClip: "text", 
         color: "transparent", 
-        letterSpacing: "2px"
+        letterSpacing: "3px"
     },
     quirk: text => text.replace(/\./g, "...")
 }
